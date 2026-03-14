@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <title>AI Sustainability Copilot</title>
+  </head>
+  <body class="bg-slate-950">
+    <div id="root"></div>
+    <script>
+      if (window.location.protocol === "file:") {
+        document.body.style.margin = "0";
+        document.body.style.fontFamily = "Inter, system-ui, sans-serif";
+        document.body.style.background = "#f8fafc";
+        document.body.style.color = "#0f172a";
+        document.getElementById("root").innerHTML = `
+          <div style="min-height:100vh;display:grid;place-items:center;padding:24px;">
+            <div style="max-width:760px;width:100%;background:#ffffff;border:1px solid #cbd5e1;border-radius:20px;padding:28px;box-shadow:0 8px 32px rgba(15,23,42,.08);">
+              <h1 style="margin:0;font-size:30px;line-height:1.2;">Project is in direct-file mode</h1>
+              <p style="margin:12px 0 0;color:#334155;">Open the app with the Vite dev server to run React properly.</p>
+              <div style="margin-top:16px;padding:14px;border:1px solid #cbd5e1;border-radius:12px;background:#f8fafc;">
+                <div>1. Open terminal in this folder</div>
+                <div>2. Run: npm install</div>
+                <div>3. Run: npm run dev</div>
+                <div>4. Open the localhost URL shown in terminal</div>
+              </div>
+              <div style="margin-top:14px;display:flex;gap:8px;flex-wrap:wrap;">
+                <a href="http://localhost:5173/" style="padding:8px 12px;border-radius:10px;background:#14b8a6;color:#ffffff;text-decoration:none;font-weight:600;">Open localhost:5173</a>
+                <a href="http://localhost:5174/" style="padding:8px 12px;border-radius:10px;background:#334155;color:#ffffff;text-decoration:none;font-weight:600;">Open localhost:5174</a>
+              </div>
+            </div>
+          </div>
+        `;
+      }
+    </script>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
